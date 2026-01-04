@@ -1,13 +1,13 @@
 {
-  "name": "Laboratory Items Manager",
+  "name": "Laboratory Manager Pro",
   "short_name": "Lab Manager",
-  "description": "Freezing & Non-Freezing Laboratory Items Manager PWA",
+  "description": "Pro Inventory, Order & Indent Management System",
   "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#667eea",
-  "theme_color": "#667eea",
-  "orientation": "portrait",
   "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#667eea",
   "icons": [
     {
       "src": "icon.png",
